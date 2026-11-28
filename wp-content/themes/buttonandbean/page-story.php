@@ -63,7 +63,7 @@
                 </div>
                 <div class="icon-text-card-text">
                     <h4>Quality</h4>
-                    <p>We put value in the richness and beauty of the products we use and the experience we provide.</p>
+                    <p>We value the richness and beauty of the products we use and the experience we provide.</p>
                 </div>
             </div>
             <div class="icon-text-card">

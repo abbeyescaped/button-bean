@@ -9,6 +9,7 @@
     a {
         color: inherit;
         text-decoration: none;
+        font-family: "LeagueSpartan", sans-serif;
     }
 
     a:hover, a> p:hover {
@@ -106,7 +107,6 @@ p {
     p {
         color: white;
     }
-
 }
 
 .button-blue {
@@ -257,6 +257,11 @@ p {
     font-size: 18px;
     gap: 12px;
     margin-right: 12px;
+
+    a:hover {
+        font-weight: 600;
+        transition: 200ms;
+    }
 }
 
 .hero-content {
@@ -272,7 +277,6 @@ p {
 
     .text-content {
         margin: 12px 0px;
-        max-width: 750px;
 
         p {
             color: white;
@@ -327,9 +331,9 @@ p {
     max-width: 750px;
     text-align: center;
 
-   p {
-    margin-top: 8px;
-   }
+    p {
+        margin-top: 8px;
+    }
 }
 
 .text-content-left {
@@ -339,9 +343,10 @@ p {
     max-width: 750px;
     text-align: center;
 
-   p {
-    margin-top: 12px;
-   }
+    p {
+        color: #745F50;
+        margin-top: 12px;
+    }
 
 }
 
@@ -463,14 +468,20 @@ p {
     font-weight: 600;
 }
 
+.find-us-cta-heading {
+    line-height: 1.4;
+
+    span {
+        line-height: 1.2;
+    }
+}
+
 .events-carousel {
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     width: 100%;
     grid-gap: 16px;
     margin-top: 24px;
-
-    
 }
 
 .event-card {
@@ -560,6 +571,7 @@ p {
     }
 
     .text-content {
+
         p {
             color: #745F50;
         }
@@ -574,7 +586,7 @@ p {
     padding: 12px;
     background-color: #EDEDD7;
     border-radius: 16px;;
-    margin-bottom: 24px;
+    margin-bottom: 16px;
 }
 
 /* Footer Styles Desktop */
@@ -646,6 +658,7 @@ nav {
 .footer-nav-links {
 
     p {
+        color: #361B08;
         text-transform: uppercase;
     }
 }
@@ -658,6 +671,11 @@ nav {
 
     li {
         margin-top: 12px;
+    }
+
+    a:hover {
+        font-weight: 600;
+        transition: 200ms;
     }
 }
 
@@ -686,6 +704,11 @@ nav {
     }
 }
 
+.instagram-logo {
+    width: 32px;
+    height: 32px;
+}
+
 .footer-bottom {
     display: flex;
     flex-direction: column;
@@ -698,8 +721,12 @@ nav {
     padding: 12px 0px;
     border-bottom: 1px solid #D4CEB9;
 
-    p {
+    p, a {
         color: #745F50;
+    }
+
+    a {
+        font-size: 18px;
     }
 }
 
@@ -789,7 +816,6 @@ nav {
 }
 
 .footer-ctas-mobile {
-    display: flex;
     align-items: center;
 }
 
@@ -799,8 +825,12 @@ nav {
     margin: 40px 0px;
     gap: 12px;
 
-    p {
+    p, a {
         color: #745F50;
+    }
+
+    a {
+        font-size: 18px;
     }
 }
 
@@ -880,6 +910,10 @@ nav {
     z-index: 0;
     overflow: hidden;
     padding: 80px 0px;
+
+    h2 {
+        text-align: center;
+    }
 }
 
 .values-cards-container {
@@ -1047,6 +1081,9 @@ nav {
     align-items: center;
     margin: 80px 0px;
 
+    .text-content {
+        margin-top: 12px;
+    }
 }
 
 .slow-bar-cards-container {

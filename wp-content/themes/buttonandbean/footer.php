@@ -51,12 +51,12 @@
             <a class="radial-button" href="contact-us">
                 <p>Connect with us!</p>
             </a>
-        <a href="https://www.instagram.com/buttonandbean.cc"><img src="<?= get_template_directory_uri();?>/assets/img/instagram-blue.svg" target="_blank"></a>
+        <a class="instagram-logo" href="https://www.instagram.com/buttonandbean.cc" target="_blank"><img src="<?= get_template_directory_uri();?>/assets/img/instagram-blue.svg"></a>
         </div>
         </div>
         <div class="footer-bottom">
             <div class="content-links-container-top">
-                <p>info@buttonandbean.cc</p>
+                <a href="mailto:info@buttonandbean.cc" target="_blank">info@buttonandbean.cc</a>
                 <p>612-300-3338</p>
                 <p>St.Paul, MN</p>
             </div>
@@ -108,7 +108,7 @@
                 <a class="radial-button" href="contact-us">
                     <p>Connect with us!</p>
                 </a>
-                <a href="https://www.instagram.com/buttonandbean.cc"><img src="<?= get_template_directory_uri();?>/assets/img/instagram-blue.svg" target="_blank"></a>
+                <a class="instagram-logo" href="https://www.instagram.com/buttonandbean.cc" target="_blank"><img src="<?= get_template_directory_uri();?>/assets/img/instagram-blue.svg"></a>
             </div>
         </div>
         <div class="footer-bottom-content-mobile">
@@ -123,7 +123,7 @@
             </nav>
             </div>
             <div class="content-links-container-top-mobile">
-                <p>info@buttonandbean.cc</p>
+                <a href="mailto:info@buttonandbean.cc" target="_blank">info@buttonandbean.cc</a>
                 <p>612-300-3338</p>
                 <p>St.Paul, MN</p>
             </div>

@@ -10,7 +10,7 @@
             </div>
             <div class="text-content">
                 <h1>Find where we're headed next!</h1>
-                <p>As a completely mobile coffee cart, Button & Bean was made to be everywhere and anywhere. We meet people and places where they are all across the Twin Cities area. Anything upcoming events or pop-ups we have can be checked out below!</p>
+                <p>As a completely mobile coffee cart, Button & Bean was made to be everywhere and anywhere. We meet people and places where they are all across the Twin Cities area. You can check out our upcoming events or pop-ups below! Come slow down and enjoy a cup of coffee with us.</p>
             </div>
             </div>
         </div>
@@ -57,6 +57,7 @@
     <img class= "large-cta-image-bg" src="<?= get_template_directory_uri();?>/assets/img/blue-blue-1px.png" alt="Button and Bean logo, an illustrated face of a women with coffee beans on her cheeks">
         <div class="cta-container container">
             <img class="decorative-image button-1" src="<?= get_template_directory_uri();?>/assets/img/button1.svg" alt="button">
+            <img class="decorative-image button-2" src="<?= get_template_directory_uri();?>/assets/img/button2.svg" alt="button">
             <img class="decorative-image button-3" src="<?= get_template_directory_uri();?>/assets/img/button3.svg" alt="button">
             <img class="decorative-image button-4" src="<?= get_template_directory_uri();?>/assets/img/button4.svg" alt="button">
             <img class="decorative-image button-5" src="<?= get_template_directory_uri();?>/assets/img/button5.svg" alt="button">
@@ -67,8 +68,8 @@
             <img class="decorative-image bean-4" src="<?= get_template_directory_uri();?>/assets/img/bean4.svg" alt="bean">
             <img class="decorative-image bean-5" src="<?= get_template_directory_uri();?>/assets/img/bean5.svg" alt="bean">
             <img class="decorative-image bean-6" src="<?= get_template_directory_uri();?>/assets/img/bean6.svg" alt="bean">
-            <img class="decorative-image button-2" src="<?= get_template_directory_uri();?>/assets/img/button2.svg" alt="button">
-            <h2><span class="font-special-serif-header">Want to book us for your </span><br>next market or event?</h2>
+            <img class="cta-icon-image" src="<?= get_template_directory_uri();?>/assets/img/building-green.svg" alt="Green icon of a building">
+            <h2 class="find-us-cta-heading"><span class="font-special-serif-header">Want to book us for your </span></br>next market or event?</h2>
             <div class="button-blue">
                 <p>Connect with us!</p>
                 <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">

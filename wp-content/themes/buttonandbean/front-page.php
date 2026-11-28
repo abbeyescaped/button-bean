@@ -84,8 +84,8 @@
             <p>Crafting unforgettable experiences</p>
         </div>
         <div class="text-content">
-            <h2 class="font-special-serif-header">A memorable addition to your <span class="font-special-gradient">community events</span></h2>
-            <p>Button & Bean operates out of local farmers markets and community events. We are passionate about curating memorable events within local Minnesota community. We would love to work together to make your event something special.</p>
+            <h2 class="font-special-serif-header">A memorable addition to your <br><span class="font-special-gradient">community events</span></h2>
+            <p>Button & Bean operates out of local farmers markets and community events. We are passionate about curating memorable events within the local Minnesota community. We would love to work together to make your event something special.</p>
         </div>
         <a class="button-green" href="contact-us">
             <p>Enquire about events</p>

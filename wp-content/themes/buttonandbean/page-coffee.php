@@ -1,20 +1,22 @@
 <?php get_header(); ?>
 
     <div class="image-background-header">
-            <div class="coffee-hero-image">
-                <div class="coffee-image-overlay1"></div>
-                <div class="coffee-image-overlay2"></div>
-                <img class="absolute" src="<?= get_template_directory_uri();?>/assets/img/coffee-hero-coffee-closeup.JPEG" alt="Close up image coffee cart counter, where someone's hand is measuring coffee grinds while preparing a pour over coffee">
-                    <div class="image-background-header-text hero-text-content">
-                    <div class="text-content">
-                        <h1>Our Coffee</h1>
-                        <p>A small, diverse, and inclusive coffee company centred around the craft and experience of coffee. At Button & Bean, we embrace the slow bar philosophy: taking a moment to appreciate the process of making and enjoying coffee.</p>
-                    </div>
-                    <a class="button-green" href="<?= get_template_directory_uri();?>/assets/pdfs/bb-menu.pdf" target="_blank">
-                        <p>Our Menu</p>
-                    </a>
+        <div class="coffee-hero-image">
+            <div class="coffee-image-overlay1"></div>
+            <div class="coffee-image-overlay2"></div>
+            <img class="absolute" src="<?= get_template_directory_uri();?>/assets/img/coffee-hero-coffee-closeup.JPEG" alt="Close up image coffee cart counter, where someone's hand is measuring coffee grinds while preparing a pour over coffee">
+            <div class="image-background-header-text">
+                <div class="hero-text-content center-content">
+                <div class="text-content">
+                    <h1>Our Coffee</h1>
+                    <p>A small, diverse, and inclusive coffee company centred around the craft and experience of coffee. At Button & Bean, we embrace the slow bar philosophy: taking a moment to appreciate the process of making and enjoying coffee.</p>
+                </div>
+                <a class="button-green" href="<?= get_template_directory_uri();?>/assets/pdfs/bb-menu.pdf" target="_blank">
+                    <p>Our Menu</p>
+                </a>
+                </div>
             </div>
-            </div>
+        </div>
     </div>
 
     <div class="slow-bar-section">
@@ -24,7 +26,7 @@
                 <p>Our Mantra</p>
         </div>
         <div class="text-content">
-            <h2>We believe in the<br><span class="font-special-gradient">slow bar philosophy</h2>
+            <h2 class="font-special-serif-header">We believe in the<br><span class="font-special-gradient">slow bar philosophy</h2>
             <p>The slow bar is at the heart of Button & Bean. In a culture that often prioritizes speed and convenience, we want to create an intentional alternative in the coffee and service industry. Our drinks will be made with care, attention, and quality rather prioritizing quickness and efficiency.</p>
         </div>
         <div class="slow-bar-cards-container">
@@ -95,13 +97,12 @@
                         <p>Button & Bean specializes in pour-overs, a brewing method that highlights the flavor and depth of coffee. We stand by this brewing method thanks to the complete manual control, ensuring each cup of coffee is made precisely with care and craft.</p>
                         <p>The intentional care we put into craft makes this more than a cup of coffee; it’s a coffee experience.</p>
                     </div>
-                    <div class="button-green">
+                    <a class="button-green" href="<?= get_template_directory_uri();?>/assets/pdfs/bb-menu.pdf" target="_blank">
                         <p>Our Menu</p>
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M14.7142 5.28583L5.28589 14.7142M15.0001 11.6667V5H8.33339" stroke="#928A42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-
-                    </div>
+                            <path d="M14.7142 5.28583L5.28589 14.7142M15.0001 11.6667V5H8.33339" stroke="#928A42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                    </a>
                 </div>
             </div>
             <div class="single-card-container cafecita-card">
@@ -117,9 +118,8 @@
                     <a class="button-green" href="https://cafecitacoffee.com/" target="_blank">
                         <p>Check out Cafecita Beans</p>
                         <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M14.7142 5.28583L5.28589 14.7142M15.0001 11.6667V5H8.33339" stroke="#928A42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
-
+                            <path d="M14.7142 5.28583L5.28589 14.7142M15.0001 11.6667V5H8.33339" stroke="#928A42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
                     </a>
                 </div>
                 <img class="coffee-card-image-content" src="<?= get_template_directory_uri();?>/assets/img/cafecita-coffee-beans.png" alt="A row of Cafecita coffee bean bags sits on coffee shop counter">
