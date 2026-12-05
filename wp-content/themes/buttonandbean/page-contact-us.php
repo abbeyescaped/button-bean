@@ -12,7 +12,7 @@
                 </div>
             <div class="contact-form">
             <h3>Lets chat - Fill out the form to get in touch!</h3>
-            <form action="https://formsubmit.co/atlittle44@gmail.com" method="POST">
+            <form action="https://formsubmit.co/info@buttonandbean.cc" method="POST">
                 <input type="text" name="name" placeholder="Name" required>
                 <input type="email" name="email" placeholder="Email Address" required>
                 <input type="text" name="subject" placeholder="Subject" required>

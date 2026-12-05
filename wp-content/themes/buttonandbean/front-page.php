@@ -3,7 +3,7 @@
     <div class="hero-content">
         <div class="hero-overlay1"></div>
         <div class="hero-overlay2"></div>
-        <video src="<?= get_template_directory_uri();?>/assets/videos/hero-video.mp4" poster="<?= get_template_directory_uri();?>/assets/img/poster.JPEG" muted plays inline autoplay loop></video>
+        <video src="<?= get_template_directory_uri();?>/assets/videos/hero-video.mp4" poster="<?= get_template_directory_uri();?>/assets/img/poster.png" muted plays inline autoplay loop></video>
         <div class="hero-text-content center-content">
             <div class="chip-reverse">
             <img src="<?= get_template_directory_uri();?>/assets/img/sparkles-icon-white.svg" alt="White sparkles icon"/>
@@ -61,7 +61,7 @@
                 </a>
             </div>
             <div class="content-card">
-                <img class="content-card-image" src="<?= get_template_directory_uri();?>/assets/img/ourcoffee-image.JPEG" alt="An iced coffee sits on a table surrounded by bright flowers and creative company assets such as a business card and menu">
+                <img class="content-card-image" src="<?= get_template_directory_uri();?>/assets/img/ourcoffee-image.png" alt="An iced coffee sits on a table surrounded by bright flowers and creative company assets such as a business card and menu">
                 <div class="content-card-text">
                     <h3>Our Coffee</h3>
                     <p>We care deeply about both the way in which coffee is crafted and the way in which it is enjoyed with others. Button & Bean believes in taking a step back and enjoying the cup of coffee for what it is and with the people around you.</p>
@@ -69,8 +69,8 @@
                 <a class="button-green" href="coffee">   
                     <p>How it's made</p>
                     <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M14.7142 5.28583L5.28589 14.7142M15.0001 11.6667V5H8.33339" stroke="#928A42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>
+                        <path d="M14.7142 5.28583L5.28589 14.7142M15.0001 11.6667V5H8.33339" stroke="#928A42" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
                 </a>
             </div>
         </div>

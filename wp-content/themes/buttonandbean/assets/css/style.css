@@ -275,14 +275,6 @@ p {
     z-index: 1;
     overflow: hidden;
 
-    .text-content {
-        margin: 12px 0px;
-
-        p {
-            color: white;
-        }
-    }
-    
     video {
         position: absolute;
         top: 0;
@@ -293,8 +285,25 @@ p {
         z-index: -2;
     }
 
+    .chip-reverse {
+        
+        p {
+            text-shadow: 0 4px 16px rgba(0, 0, 0, .25);
+        }
+    }
+
+    .text-content {
+        margin: 12px 0px;
+
+        p {
+            color: white;
+            text-shadow: 0 4px 16px rgba(0, 0, 0, .25);
+        }
+    }
+
     h1 {
         color: white;
+        text-shadow: 0 4px 16px rgba(0, 0, 0, .25);
     }
 }
 

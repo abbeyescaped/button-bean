@@ -11,13 +11,13 @@
         }
     }
 
-}
-
-@media (max-width: 1280px) {
-
     .content-card {
         padding: 24px;
     }
+
+}
+
+@media (max-width: 1280px) {
 
     .content-card-image {
         height: 360px;
