@@ -13,5 +13,5 @@
     font-family: "Lazydog";
     src:
     url("../fonts/Lazydog-Kids-Font/web-fonts/lazydog-webfont.woff2") format("woff2"),
-    url("../fonts/Lazydog-Kids-Font/web-fonts/lazydog-webfont.woff") format("woff"),
+    url("../fonts/Lazydog-Kids-Font/web-fonts/lazydog-webfont.woff") format("woff");
 }
