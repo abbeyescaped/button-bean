@@ -546,10 +546,9 @@ p {
 .large-cta {
     display: flex;
     position: relative;
-    padding: 40px 16px;
+    padding: 40px 0px;
     overflow: hidden;
     gap: 16px;
-    width: 100%;
     z-index: 0;
 
     .large-cta-image-bg {
@@ -1210,11 +1209,14 @@ nav {
     h4 {
         color: #928A42;
     }
+
+    p {
+        margin-top: 12px;
+    }
 }
 
 .event-title {
-    margin-top: 24px;
-    margin-bottom: 12px;
+    padding-top: 12px;
     color: #361B08;
     font-weight: 600;
 }

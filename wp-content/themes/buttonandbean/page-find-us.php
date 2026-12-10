@@ -27,27 +27,46 @@
         </div>
         <div class="monthly-section">
             <div class="monthly-header">
-                <h4>June</h4>
+                <h4>December</h4>
+                <h4>2026</h4>
+            </div>
+            <div class="monthly-events">
+            <div class="event-item">
+                <img class="event-image" src="<?= get_template_directory_uri();?>/assets/img/placeholder-event-image.JPEG" alt="People gathering around a cute and fully stocked coffee cart ready to be served">
+                <div class="event-details">
+                    <h4>18th</h4>
+                    <p class="event-title">Tilsner Artist Lofts</p>
+                    <p>300 Broadway St, St Paul, MN 55101</p>
+                    <p>5pm - 9pm</p>
+                </div>
+            </div>
+            <div class="event-item">
+                <img class="event-image" src="<?= get_template_directory_uri();?>/assets/img/placeholder-event-image.JPEG" alt="People gathering around a cute and fully stocked coffee cart ready to be served">
+                <div class="event-details">
+                    <h4>19th, 20th</h4>
+                    <p class="event-title">Tilsner Artist Lofts</p>
+                    <p>300 Broadway St, St Paul, MN 55101</p>
+                    <p>11am - 3pm</p>
+                </div>
+            </div>
+            </div>
+        </div>
+        <div class="monthly-section">
+            <div class="monthly-header">
+                <h4>January</h4>
                 <h4>2027</h4>
             </div>
             <div class="monthly-events">
             <div class="event-item">
                 <img class="event-image" src="<?= get_template_directory_uri();?>/assets/img/placeholder-event-image.JPEG" alt="People gathering around a cute and fully stocked coffee cart ready to be served">
                 <div class="event-details">
-                    <h4>16, 17, 18</h4>
-                    <p class="event-title">St. John’s Farmers Market</p>
-                    <p>8am - 2pm</p>
+                    <h4>2nd</h4>
+                    <p class="event-title">The Bouldering Project Minneapolis</p>
+                    <p>300 Broadway St, St Paul, MN 55101</p>
+                    <p>8am - 12pm</p>
                 </div>
             </div>
-            <div class="event-item">
-                <img class="event-image" src="<?= get_template_directory_uri();?>/assets/img/placeholder-event-image.JPEG" alt="People gathering around a cute and fully stocked coffee cart ready to be served">
-                <div class="event-details">
-                    <h4>Every Saturday</h4>
-                    <p class="event-title">St. John’s Farmers Market</p>
-                    <p>8am - 2pm</p>
-                </div>
             </div>
-        </div>
         </div>
         </div>
     </div>

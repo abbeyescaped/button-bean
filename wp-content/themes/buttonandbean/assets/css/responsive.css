@@ -217,7 +217,6 @@
         .button-green {
             width: 100%;
         }
-
     }
 
     .coffee-card-text-content {
@@ -243,7 +242,7 @@
     }
 
     .event-title {
-        margin-top: 12px;
+        padding-top: 0px;
     }
 
     .event-item {
